@@ -44,7 +44,7 @@ super + b
 
 # Start Discord (vesktop)
 super + d
-    vesktop
+	vesktop --disable-features=AcceleratedVideoEncoder --disable-webrtc-hw-encoding
 
 # Open htop (Process Viewer)
 super + h

@@ -30,10 +30,12 @@ SAVEHIST=10000
 # Aliases
 
 alias copy="xclip -selection clipboard"
-alias ls='eza'
+alias grep='grep --color=auto'
 alias la='eza -a'
 alias ll='eza -la'
-alias grep='grep --color=auto'
+alias ls='eza'
+alias n='tmux new -As notes'
+alias screen='TERM=xterm-256color screen'
 alias vimrc='vim /home/$USER/.vimrc'
 alias zshrc='vim /home/$USER/.zshrc'
 

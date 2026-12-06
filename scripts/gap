@@ -2,7 +2,11 @@
 
 # gap a simple script to automate pushing to github
 
-[ "$#" -lt 3 ] && echo "usage: $0 [branch] [comment] [file(s)]" && exit 1
+if [ "$#" -lt 3 ];
+then
+	echo "usage: $0 [branch] [comment] [file(s)]"
+	exit 1
+fi
 
 BRANCH="$1"
 COMMENT="$2"

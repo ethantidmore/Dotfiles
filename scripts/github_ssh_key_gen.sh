@@ -1,8 +1,8 @@
 #!/bin/sh
 
-EMAIL="ethantidmore@proton.me"
+EMAIL="ethantidmore06@gmail.com"
 KEY_NAME="github_key"
-USER_NAME="Zing-E"
+USER_NAME="ethantidmore"
 
 mkdir -p "$HOME/.ssh" 2>/dev/null
 
