@@ -3,7 +3,6 @@
 for pair in \
   ".Xresources:$HOME/.Xresources" \
   ".fehbg:$HOME/.fehbg" \
-  ".vimrc:$HOME/.vimrc" \
   ".xinitrc:$HOME/.xinitrc" \
   ".zshrc:$HOME/.zshrc" \
   "bspwmrc:$HOME/.config/bspwm/bspwmrc" \

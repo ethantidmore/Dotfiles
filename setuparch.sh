@@ -30,7 +30,6 @@ yay -S brave-bin deepfilternet-plugin-pipewire-bin gruvbox-dark-gtk htop-vim ves
 # Install dotfiles
 cp .Xresources /home/"$USER"
 cp .fehbg /home/"$USER"
-cp .vimrc /home/"$USER"
 cp .xinitrc /home/"$USER"
 cp .zshrc /home/"$USER"
 cp bspwmrc /home/"$USER"/.config/bspwm
