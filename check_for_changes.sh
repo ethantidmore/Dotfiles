@@ -12,10 +12,14 @@ for pair in \
   "rc.conf:$HOME/.config/ranger/rc.conf" \
   "settings.ini:$HOME/.config/gtk-3.0/settings.ini" \
   "sxhkdrc:$HOME/.config/sxhkd/sxhkdrc" \
+  easyeffects/db/* \
   scripts/*; do
   if [[ "$pair" == *:* ]]; then
     src="${pair%%:*}"
     dst="${pair#*:}"
+  elif [[ "$pair" == easyeffects/db/* ]]; then
+    src="$pair"
+    dst="$HOME/.config/$pair"
   else
     src="$pair"
     dst="$HOME/.local/bin/$(basename "$pair")"
