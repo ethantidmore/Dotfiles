@@ -38,10 +38,6 @@ super + z
 super + q
 	st -e sh -c "cd ~/linux && aerc"
 
-# Open Blueberry (Bluetooth)
-super + b
-    blueberry
-
 # Start Discord (vesktop)
 super + d
 	vesktop --disable-features=AcceleratedVideoEncoder --disable-webrtc-hw-encoding
