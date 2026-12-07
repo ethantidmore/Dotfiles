@@ -36,7 +36,6 @@ alias ll='eza -la'
 alias ls='eza'
 alias n='tmux new -As notes'
 alias screen='TERM=xterm-256color screen'
-alias vimrc='vim /home/$USER/.vimrc'
 alias zshrc='vim /home/$USER/.zshrc'
 
 # Add a extra nonroot path for this user
